@@ -1,0 +1,8 @@
+# Cookie 与二维码都含账号凭据，绝不提交
+*.txt
+!requirements.txt
+115-qr.png
+*.png
+__pycache__/
+*.pyc
+.venv/
